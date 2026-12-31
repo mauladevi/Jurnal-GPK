@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173b57"><meta name="description" content="Jurnal Harian GPK dan Monitoring PPI">
+  <link rel="manifest" href="/manifest.webmanifest"><link rel="stylesheet" href="/style.css">
+  <title>Jurnal Harian GPK</title>
+</head>
+<body>
+<header><div><strong>Jurnal Harian GPK</strong><small>Catatan layanan dan monitoring PPI</small></div><button id="logoutBtn" class="secondary hidden">Keluar</button></header>
+<main>
+  <section id="loginView" class="panel narrow">
+    <h1>Masuk</h1><p>Gunakan akun yang diberikan Admin.</p>
+    <form id="loginForm"><label>Username<input name="username" autocomplete="username" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <button type="submit">Masuk</button></form><p id="loginMsg" class="message"></p>
+  </section>
+  <section id="appView" class="hidden">
+    <div class="welcome"><div><h1 id="hello">Dashboard</h1><p id="roleText"></p></div></div>
+    <nav id="tabs"></nav>
+    <section id="content" class="panel"></section>
+  </section>
+</main>
+<footer>Jurnal GPK • Gunakan akun masing-masing dan jaga kerahasiaan data siswa.</footer>
+<script src="/app.js"></script>
+</body></html>

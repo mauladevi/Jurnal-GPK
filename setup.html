@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="/style.css"><title>Setup Admin — Jurnal GPK</title></head>
+<body><header><div><strong>Jurnal Harian GPK</strong><small>Pengaturan awal administrator</small></div></header>
+<main><section class="panel narrow"><h1>Buat Admin pertama</h1><p>Halaman ini hanya digunakan sekali setelah secret ADMIN_SETUP_KEY dipasang di Cloudflare.</p>
+<form id="setupForm"><label>Kunci setup<input name="setupKey" type="password" required></label><label>Nama administrator<input name="displayName" required></label><label>Username<input name="username" required></label><label>Password kuat (minimal 12 karakter)<input name="password" type="password" minlength="12" required></label><button>Buat Admin</button></form><p id="msg" class="message"></p><p><a href="/">Kembali ke halaman login</a></p></section></main>
+<script src="/setup.js"></script></body></html>

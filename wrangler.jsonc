@@ -1,6 +1,14 @@
+
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "jurnal-gpk",
   "pages_build_output_dir": "./public",
-  "compatibility_date": "2027-01-01"
+  "compatibility_date": "2027-01-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "jurnal-gpk-db",
+      "database_id": "b4105623-3c23-43db-9bcf-700da742ccb5"
+    }
+  ]
 }
